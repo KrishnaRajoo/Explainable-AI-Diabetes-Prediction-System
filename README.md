@@ -5,7 +5,7 @@
 
 An AI-based diabetes risk prediction system using Machine Learning and Explainable AI.
 
-🔗 Live Application: [https://aidiabetes-predictor.streamlit.app]
+🔗 Live Application: https://aidiabetespredictor-kr01.streamlit.app/
 
 
 ## Technologies Used
