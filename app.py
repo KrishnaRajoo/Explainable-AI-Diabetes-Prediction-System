@@ -1090,8 +1090,6 @@ if page == "🩺 Prediction":
 
     © 2026 Explainable AI Diabetes Prediction System
 
-    Developed by Krishna Rajoo
-
     </div>
     """, unsafe_allow_html=True)
 
@@ -1137,7 +1135,6 @@ if page=="📊 Model Performance":
 
     ©Explainable AI Diabetes Prediction System
 
-    Developed by Krishna Rajoo
 
     </div>
     """, unsafe_allow_html=True)
@@ -1263,8 +1260,6 @@ if page=="📈 Feature Importance":
 
     ©Explainable AI Diabetes Prediction System
 
-    Developed by Krishna Rajoo
-
     </div>
     """, unsafe_allow_html=True)
 
@@ -1301,8 +1296,6 @@ if page=="📊 Patient Analysis":
     <div class="footer">
 
     ©Explainable AI Diabetes Prediction System
-
-    Developed by Krishna Rajoo
 
     </div>
     """, unsafe_allow_html=True)
